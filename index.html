@@ -1,174 +1,181 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sebastián Giannini — Portfolio</title>
-  <meta name="description" content="Portfolio de Sebastián Giannini" />
-  <meta name="color-scheme" content="dark light">
+  <title>Seba Giannini — Código, cables y curiosidad</title>
+  <meta name="description" content="Portfolio de Sebastián Giannini: desarrollo Java, ciberseguridad, electrónica e IoT." />
+  <meta name="theme-color" content="#181514" />
   <meta property="og:title" content="Seba Giannini — Portfolio" />
+  <meta property="og:description" content="Desarrollo Java, ciberseguridad, electrónica e IoT." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/000000?v=4" />
-  <meta name="theme-color" content="#0ea5e9" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23181514'/%3E%3Ctext x='50' y='68' fill='%23f36e45' font-family='Arial' font-size='48' font-weight='700' text-anchor='middle'%3ESG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@type":"Person",
     "name":"Sebastián Giannini",
-    "jobTitle":"Desarrollador Java / Pentester / Analista / QA / Profesor",
-    "url":"https://kingmomogiannini.github.io/",
+    "jobTitle":"Desarrollador Java, analista QA y profesor de electrónica",
+    "url":"https://kingmomogiannini.github.io/portfolio-sgiannini/",
     "sameAs":["https://github.com/KingMomoGiannini","https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/"],
     "knowsAbout":["Java","Spring Boot","MySQL","Docker","ESP32","Arduino","IoT"]
   }
   </script>
 </head>
 <body>
-<header>
-  <div class="container">
-    <nav>
-      <div class="logo">
-        <span class="dot"></span>
-        <span>Sebastián Giannini</span>
-      </div>
-      <div class="navlinks">
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">SG</span>
+        <span>seba<span class="brand-slash">/</span>giannini</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
         <a href="#proyectos">Proyectos</a>
-        <a href="#skills">Skills</a>
-        <a href="#trayectoria">Formación</a>
+        <a href="#recorrido">Recorrido</a>
         <a href="#contacto">Contacto</a>
-        <button id="toggleTheme" class="btn small secondary" title="Cambiar tema">🌗</button>
-        <a class="btn small" href="#" id="cvLink">Descargar CV</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar a tema claro" title="Cambiar tema">
+          <span aria-hidden="true">◐</span>
+        </button>
+        <a class="text-link" id="cvLink" href="./Giannini-Sebastian.pdf" download>CV ↗</a>
       </div>
-    </nav>
-  </div>
-</header>
-
-<main class="container">
-    <section class="hero" aria-label="Presentación">
-    <div class="photo">
-        <img id="heroImg" src="./assets/greetings.png" alt="Foto de Sebastián Giannini" />
     </div>
+  </header>
 
-    <div class="intro">
-        <p class="chip">Disponible para oportunidades·</p>
+  <main id="contenido">
+    <section id="inicio" class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>01</span> CÓDIGO, CABLES Y CURIOSIDAD</p>
+        <h1 id="hero-title">Hago que las cosas <em>funcionen.</em></h1>
+        <p class="hero-lead">
+          Soy Seba. Desarrollo con Java, me interesa la seguridad y todavía disfruto entender qué pasa detrás de cada sistema.
+        </p>
+        <p class="role-line">Ahora mismo: <span id="roleTyper" data-roles='["construyendo con Spring", "aprendiendo seguridad", "conectando hardware e ideas"]'>construyendo con Spring</span><span class="cursor" aria-hidden="true">_</span></p>
 
-        <h1 class="intro-title">
-        <span class="hi">Hola mundo!</span><br>
-        <span id="typewriter"
-                data-text="Soy Sebastian Giannini, Full Stack Java Developer y les presento mi portfolio."></span>
-        <span class="caret" aria-hidden="true"></span>
-        </h1>
-        <br><br>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos">Ver lo que hice <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="https://github.com/KingMomoGiannini" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
 
-        <div class="intro-cta">
-        <a class="btn" href="#proyectos">Ver proyectos</a>
-        <a class="btn secondary" href="https://github.com/KingMomoGiannini" target="_blank" rel="noreferrer"><i class="fab fa-github"></i> GitHub</a>
-        <a class="btn secondary" href="https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/" target="_blank" rel="noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <ul class="hero-tags" aria-label="Áreas principales">
+          <li>Java &amp; Spring</li>
+          <li>Seguridad</li>
+          <li>Electrónica</li>
+        </ul>
+      </div>
+
+      <div class="portrait-area">
+        <div class="portrait-note">humano detrás del código</div>
+        <div class="portrait-frame">
+          <img src="./assets/greetings.png" alt="Ilustración de Sebastián Giannini saludando" />
         </div>
-    </div>
-    </section>
-    <section id="sobre-mi">
-    <h2 >Sobre mí</h2>
-    <div class="card">
-        <p>Hola! Soy Sebastián. Estudiante, apasionado por ciberseguridad, desarrollo de software y la tecnología.<br>
-        En mi último rol me desempeñé como <b>Desarrollador Java</b>, realizando tareas de QA, y también como <b>profesor de electrónica</b>.<br>
-        Me recibí de <b>Técnico Superior en Automatización y Robótica</b>, y actualmente continúo en formación en el sector IT y realizando capacitaciones/cursos.<br>
-        Durante mi formación aprendí lenguaje Java, C, Python, MySQL y MongoDB, y en la actualidad sigo profundizando mis conocimientos orientandome al stack de Spring.<br>
-        En mi tiempo libre me gusta salir a pasear, tocar la guitarra, hacer deporte, jugar videojuegos y pasar tiempo de calidad con mis seres queridos.</p>
-    </div>
-    </section>
-    <section id="stack">
-    <h2>Mi Stack</h2>
-    <div class="stack-logos">
-        <div class="stack-item">
-            <img src="./assets/java.png" alt="Java" />
-            <span>Java</span>
-        </div>
-        <div class="stack-item">
-            <img src="./assets/spring.png" alt="Spring Boot" />
-            <span>Spring Boot</span>
-        </div>
-        <div class="stack-item">
-            <img src="./assets/mysql.png" alt="MySQL" />
-            <span>MySQL</span>
-        </div>
-        <div class="stack-item">
-            <img src="./assets/docker.png" alt="Docker" />
-            <span>Docker</span>
-        </div>
-        <div class="stack-item">
-            <img src="./assets/react.png" alt="React" />
-            <span>React</span>
-        </div>
-        <div class="stack-item">
-            <img src="./assets/angular.png" alt="Angular" />
-            <span>Angular</span>
-        </div>
-    </div>
-    </section>
-    <section id="proyectos">
-        <h2>Proyectos destacados</h2>
-        <div class="filters" id="filters"></div>
-        <div class="grid projects" id="projectsGrid" aria-live="polite"></div>
+        <img class="metal-cat" src="./assets/metalKitten.png" alt="" aria-hidden="true" />
+      </div>
     </section>
 
-    <section id="skills">
-        <h2>Skills</h2>
-        <div class="skills">
-            <div class="skill"><b>Ciberseguridad</b><div>Pentesting · NMAP · Kali Linux · ShellScripting · Redes y Protocolos</div></div>
-            <div class="skill"><b>Backend</b><div>Java · Spring Boot · JPA/Hibernate · REST · Maven · Gradle · C · Python · Node.Js</div></div>
-            <div class="skill"><b>Datos</b><div>MySQL · PostgreSQL · SQL puro · JPA Criteria · MongoDB</div></div>
-            <div class="skill"><b>Front</b><div>HTML · CSS · JavaScript · TypeScript (básico) · JSP · React (básico)</div></div>
-            <div class="skill"><b>DevOps</b><div>Docker · GitHub Actions · CI/CD básico</div></div>
-            <div class="skill"><b>IoT</b><div>ESP32/ESP8266 · Arduino · UART/I2C/SPI · LCD · DHT</div></div>
-            <div class="skill"><b>Docencia</b><div>Guías prácticas · PCB · Soldadura · Sensores · Desarrollo Web</div></div>
+    <section id="sobre-mi" class="section container" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span>02</span> UN POCO SOBRE MÍ</p>
+        <h2 id="about-title">No llegué a sistemas por casualidad.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>
+            Soy Técnico Superior en Automatización y Robótica y actualmente curso la Licenciatura en Informática. En mi último rol trabajé como desarrollador Java, colaboré en QA y también fui profesor de electrónica.
+          </p>
+          <p>
+            Me sigo formando en desarrollo de software, ciberseguridad y el ecosistema Spring. Me gusta pasar de una idea a algo que se pueda probar, romper, ajustar y volver a intentar.
+          </p>
         </div>
+        <aside class="side-note" aria-label="Intereses personales">
+          <span class="note-pin" aria-hidden="true"></span>
+          <p class="note-title">Fuera de la pantalla</p>
+          <p>Guitarra, deporte, videojuegos, paseos y tiempo de calidad con mi gente.</p>
+        </aside>
+      </div>
     </section>
 
-    <section id="trayectoria">
-        <h2>Formación</h2>
-        <div class="timeline">
-            <div class="event">
-                <b>Licenciatura en Informatica</b>
-                <div class="meta">En curso</div>
-            </div>
-            <div class="event">
-                <b>Tecnicatura Superior en Automatización y Robótica</b>
-                <div class="meta">2015 - 2017</div>
-            </div>
-            <div class="event">
-                <a href="https://todocodeacademy.com/certificate/spring-boot-poe/"><b>Desarrollo de APIs en Java con Spring Boot</b></a>
-                <div class="meta">2024 - 2025</div>
-            </div>
-            <div class="event">
-                <a href="https://todocodeacademy.com/certificate/m7p/"><b>Microservicios con Spring Cloud</b></a>
-                <div class="meta">Sep. 2025</div>
-            </div>
+    <section id="stack" class="section container" aria-labelledby="stack-title">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow"><span>03</span> HERRAMIENTAS DE TRABAJO</p>
+          <h2 id="stack-title">Mi stack, sin humo.</h2>
         </div>
+        <p>Las tecnologías con las que vengo construyendo y aprendiendo.</p>
+      </div>
+      <div class="stack-logos">
+        <div class="stack-item"><img src="./assets/java.png" alt="Java" /><span>Java</span></div>
+        <div class="stack-item"><img src="./assets/spring.png" alt="Spring Boot" /><span>Spring Boot</span></div>
+        <div class="stack-item"><img src="./assets/mysql.png" alt="MySQL" /><span>MySQL</span></div>
+        <div class="stack-item"><img src="./assets/docker.png" alt="Docker" /><span>Docker</span></div>
+        <div class="stack-item"><img src="./assets/react.png" alt="React" /><span>React</span></div>
+        <div class="stack-item"><img src="./assets/angular.png" alt="Angular" /><span>Angular</span></div>
+      </div>
     </section>
 
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <div class="grid" style="grid-template-columns:1.2fr .8fr">
-            <div class="card">
-                <b>Comunicate conmigo:</b>
-                <ul>
-                <li><a href="https://github.com/KingMomoGiannini" target="_blank" rel="noreferrer"><i class="fab fa-github"></i> GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/" target="_blank" rel="noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
-                <li><a id="emailLink" href="mailto:sebastiangiannini95@gmail.com"><i class="fas fa-envelope"></i> sebastiangiannini95@gmail.com</a></li>
-                </ul>
-            </div>
+    <section id="proyectos" class="section container" aria-labelledby="projects-title">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow"><span>04</span> PROYECTOS</p>
+          <h2 id="projects-title">Cosas que saqué del papel.</h2>
         </div>
+        <p>Una mezcla de backend, automatización y desafíos full stack.</p>
+      </div>
+      <div class="filters" id="filters" aria-label="Filtrar proyectos por tecnología"></div>
+      <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
     </section>
-</main>
 
-<footer>
-    <div class="container">
-        Hecho con HTML, CSS y un poco de JS. © <span id="year"></span> Seba Giannini.
-    </div>
-</footer>
-<script defer src="script.js"></script>
+    <section id="skills" class="section container" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span>05</span> LO QUE TRAIGO A LA MESA</p>
+        <h2 id="skills-title">Áreas en las que me muevo.</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><h3>Backend</h3><p>Java · Spring Boot · JPA/Hibernate · REST · Maven · Gradle · C · Python · Node.js</p></article>
+        <article class="skill-card"><h3>Seguridad</h3><p>Pentesting · Nmap · Kali Linux · shell scripting · redes y protocolos</p></article>
+        <article class="skill-card"><h3>Datos</h3><p>MySQL · PostgreSQL · SQL · JPA Criteria · MongoDB</p></article>
+        <article class="skill-card"><h3>Frontend</h3><p>HTML · CSS · JavaScript · TypeScript básico · JSP · React básico</p></article>
+        <article class="skill-card"><h3>Infra</h3><p>Docker · GitHub Actions · CI/CD básico</p></article>
+        <article class="skill-card"><h3>IoT y docencia</h3><p>ESP32/ESP8266 · Arduino · UART/I2C/SPI · sensores · guías prácticas · PCB</p></article>
+      </div>
+    </section>
+
+    <section id="recorrido" class="section container" aria-labelledby="journey-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span>06</span> RECORRIDO</p>
+        <h2 id="journey-title">Aprender, hacer, repetir.</h2>
+      </div>
+      <ol class="timeline">
+        <li class="timeline-item"><span class="timeline-date">En curso</span><div><h3>Licenciatura en Informática</h3><p>Formación universitaria actual.</p></div></li>
+        <li class="timeline-item"><span class="timeline-date">2015—2017</span><div><h3>Tecnicatura Superior en Automatización y Robótica</h3><p>La base que conectó hardware, control y programación.</p></div></li>
+        <li class="timeline-item"><span class="timeline-date">2024—2025</span><div><h3><a href="https://todocodeacademy.com/certificate/spring-boot-poe/" target="_blank" rel="noreferrer">Desarrollo de APIs en Java con Spring Boot ↗</a></h3><p>Profundización en el stack con el que hoy más construyo.</p></div></li>
+        <li class="timeline-item"><span class="timeline-date">Sep. 2025</span><div><h3><a href="https://todocodeacademy.com/certificate/m7p/" target="_blank" rel="noreferrer">Microservicios con Spring Cloud ↗</a></h3><p>Arquitecturas distribuidas, comunicación entre servicios y práctica.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="contacto" class="section container contact-section" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow"><span>07</span> CONTACTO</p>
+        <h2 id="contact-title">¿Hablamos?</h2>
+        <p>Si te interesa trabajar conmigo o querés charlar sobre un proyecto, escribime.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:sebastiangiannini95@gmail.com"><span>Mail</span><strong>sebastiangiannini95@gmail.com</strong><b aria-hidden="true">↗</b></a>
+        <a href="https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/" target="_blank" rel="noreferrer"><span>LinkedIn</span><strong>Sebastián Giannini</strong><b aria-hidden="true">↗</b></a>
+        <a href="https://github.com/KingMomoGiannini" target="_blank" rel="noreferrer"><span>GitHub</span><strong>@KingMomoGiannini</strong><b aria-hidden="true">↗</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><span>Hecho a mano con HTML, CSS y JavaScript.</span><span>© <span id="year"></span> Seba Giannini.</span></div>
+  </footer>
+  <script type="module" src="./js/app.js"></script>
 </body>
 </html>
