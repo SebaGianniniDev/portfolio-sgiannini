@@ -19,7 +19,7 @@
     "description":"Mi perfil profesional combina el desarrollo de software, la electrónica y la automatización. Mi formación y experiencia me permiten desenvolverme con soltura tanto en hardware como en software.",
     "url":"https://sebagianninidev.github.io/portfolio-sgiannini/",
     "sameAs":["https://github.com/SebaGianniniDev","https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/"],
-    "knowsAbout":["Java","Spring Boot","MySQL","Docker","ESP32","Arduino","IoT"]
+    "knowsAbout":["Java","Spring Boot","JavaScript","React","MySQL","PostgreSQL","Docker","Git","Linux","Python","Arduino","ESP32","IoT"]
   }
   </script>
 </head>
@@ -44,7 +44,6 @@
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar a tema claro" title="Cambiar tema">
           <span aria-hidden="true">◐</span>
         </button>
-        <a class="text-link" id="cvLink" href="./Giannini-Sebastian.pdf" download>CV ↗</a>
       </div>
     </div>
   </header>
@@ -112,12 +111,18 @@
         <p>A lo largo de mi formación y experiencia profesional incorporé distintas tecnologías y herramientas que utilizo para desarrollar aplicaciones, analizar sistemas, resolver incidencias e implementar soluciones.</p>
       </div>
       <div class="stack-logos">
-        <div class="stack-item"><img src="./assets/java.png" alt="Java" /><span>Java</span></div>
-        <div class="stack-item"><img src="./assets/spring.png" alt="Spring Boot" /><span>Spring Boot</span></div>
-        <div class="stack-item"><img src="./assets/mysql.png" alt="MySQL" /><span>MySQL</span></div>
-        <div class="stack-item"><img src="./assets/docker.png" alt="Docker" /><span>Docker</span></div>
-        <div class="stack-item"><img src="./assets/react.png" alt="React" /><span>React</span></div>
-        <div class="stack-item"><img src="./assets/angular.png" alt="Angular" /><span>Angular</span></div>
+        <div class="stack-item"><img src="./assets/java.png" alt="Java" loading="lazy" /><span>Java</span></div>
+        <div class="stack-item"><img src="./assets/spring.png" alt="Spring Boot" loading="lazy" /><span>Spring Boot</span></div>
+        <div class="stack-item"><img src="./assets/javascript.svg" alt="JavaScript" loading="lazy" /><span>JavaScript</span></div>
+        <div class="stack-item"><img src="./assets/react.png" alt="React" loading="lazy" /><span>React</span></div>
+        <div class="stack-item"><img src="./assets/mysql.png" alt="MySQL" loading="lazy" /><span>MySQL</span></div>
+        <div class="stack-item"><img src="./assets/postgresql.svg" alt="PostgreSQL" loading="lazy" /><span>PostgreSQL</span></div>
+        <div class="stack-item"><img src="./assets/docker.png" alt="Docker" loading="lazy" /><span>Docker</span></div>
+        <div class="stack-item"><img src="./assets/git.svg" alt="Git" loading="lazy" /><span>Git</span></div>
+        <div class="stack-item"><img src="./assets/linux.svg" alt="Linux" loading="lazy" /><span>Linux</span></div>
+        <div class="stack-item"><img src="./assets/python.svg" alt="Python" loading="lazy" /><span>Python</span></div>
+        <div class="stack-item"><img src="./assets/arduino.svg" alt="Arduino" loading="lazy" /><span>Arduino</span></div>
+        <div class="stack-item"><img src="./assets/esp32.svg" alt="ESP32" loading="lazy" /><span>ESP32</span></div>
       </div>
     </section>
 
@@ -140,12 +145,48 @@
         <p class="section-intro">Me interesa comprender la tecnología desde distintas perspectivas, tanto en el desarrollo de nuevas soluciones como en el análisis, mantenimiento y mejora de sistemas existentes.</p>
       </div>
       <div class="skills-grid">
-        <article class="skill-card"><h3>Backend</h3><p>Java · Spring Boot · JPA/Hibernate · REST · Maven · Gradle · C · Python · Node.js</p></article>
-        <article class="skill-card"><h3>Seguridad</h3><p>Pentesting · Nmap · Kali Linux · shell scripting · redes y protocolos</p></article>
-        <article class="skill-card"><h3>Datos</h3><p>MySQL · PostgreSQL · SQL · JPA Criteria · MongoDB</p></article>
-        <article class="skill-card"><h3>Frontend</h3><p>HTML · CSS · JavaScript · TypeScript básico · JSP · React básico</p></article>
-        <article class="skill-card"><h3>Infra</h3><p>Docker · GitHub Actions · CI/CD básico</p></article>
-        <article class="skill-card"><h3>IoT y docencia</h3><p>ESP32/ESP8266 · Arduino · UART/I2C/SPI · sensores · guías prácticas · PCB</p></article>
+        <article class="skill-card">
+          <h3>Desarrollo de software</h3>
+          <p>Aplicaciones web, APIs REST, arquitectura backend y sistemas distribuidos.</p>
+          <p class="skill-technologies">Tecnologías: Java · Spring Boot · JavaScript · React</p>
+        </article>
+        <article class="skill-card">
+          <h3>Análisis de sistemas</h3>
+          <p>Relevamiento de requerimientos, análisis de procesos e integración de sistemas.</p>
+          <p class="skill-technologies">Tecnologías y herramientas: ERP · SQL · Documentación técnica</p>
+        </article>
+        <article class="skill-card">
+          <h3>Ciberseguridad</h3>
+          <p>Seguridad de aplicaciones, redes, autenticación y análisis de vulnerabilidades.</p>
+          <p class="skill-technologies">Tecnologías: Kali Linux · Nmap · OAuth2 · JWT</p>
+        </article>
+        <article class="skill-card">
+          <h3>Calidad de software</h3>
+          <p>Pruebas funcionales y unitarias, detección de incidencias y validación de soluciones.</p>
+          <p class="skill-technologies">Tecnologías: JUnit · Mockito · Swagger/OpenAPI</p>
+        </article>
+        <article class="skill-card">
+          <h3>Soporte e infraestructura IT</h3>
+          <p>Diagnóstico de problemas, mantenimiento de sistemas y resolución de incidencias.</p>
+          <p class="skill-technologies">Tecnologías: Linux · Docker · Git · Redes</p>
+        </article>
+        <article class="skill-card">
+          <h3>Electrónica y automatización</h3>
+          <p>Diseño electrónico, sistemas embebidos e integración de hardware y software.</p>
+          <p class="skill-technologies">Tecnologías: ESP32 · Arduino · C/C++ · IoT</p>
+        </article>
+      </div>
+      <div class="competencies" aria-labelledby="competencies-title">
+        <h3 id="competencies-title">Competencias profesionales</h3>
+        <p class="section-intro">Además de mis conocimientos técnicos, mi experiencia me permitió desarrollar capacidades que aplico al análisis, diagnóstico y resolución de problemas en distintos entornos tecnológicos.</p>
+        <dl class="competencies-list">
+          <div><dt>Capacidad analítica</dt><dd>Comprensión de problemáticas, procesos y requerimientos.</dd></div>
+          <div><dt>Resolución de incidencias</dt><dd>Diagnóstico, identificación de causas y validación de soluciones.</dd></div>
+          <div><dt>Integración tecnológica</dt><dd>Interacción entre hardware, software, dispositivos y servicios.</dd></div>
+          <div><dt>Pensamiento sistémico</dt><dd>Comprensión de sistemas y sus interdependencias.</dd></div>
+          <div><dt>Adaptabilidad tecnológica</dt><dd>Incorporación de herramientas y conocimientos en distintos entornos.</dd></div>
+          <div><dt>Comunicación técnica</dt><dd>Documentación y transmisión clara de conocimientos.</dd></div>
+        </dl>
       </div>
     </section>
 

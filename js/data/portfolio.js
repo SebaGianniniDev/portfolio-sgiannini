@@ -1,8 +1,3 @@
-export const siteConfig = {
-  email: "sebastiangiannini95@gmail.com",
-  cvUrl: "./Giannini-Sebastian.pdf"
-};
-
 export const projects = [
   {
     title: "Gestión de reservas",
