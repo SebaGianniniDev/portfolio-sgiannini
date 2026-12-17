@@ -135,7 +135,7 @@ h2 { max-width: 17ch; margin-bottom: 0; font-size: clamp(2.25rem, 5vw, 4.3rem); 
 .project-index { color: var(--rust); font-family: var(--font-display); font-size: 5rem; letter-spacing: 0.04em; opacity: 0.85; }
 .project-index::after { content: "—"; color: var(--gold); }
 .project-content { display: flex; flex: 1; flex-direction: column; padding: 1.2rem; }
-.project-title { margin-bottom: 0.6rem; font-family: var(--font-display); font-size: 1.8rem; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; }
+.project-title { overflow-wrap: anywhere; margin-bottom: 0.6rem; font-family: var(--font-display); font-size: 1.8rem; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; }
 .project-title a { text-decoration: none; }
 .project-title a:hover { color: var(--rust); }
 .project-description { margin-bottom: 1.1rem; color: var(--muted); font-size: 0.92rem; line-height: 1.52; }
