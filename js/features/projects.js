@@ -50,7 +50,7 @@ export function initProjects(projects) {
 
     grid.replaceChildren();
     if (!visibleProjects.length) {
-      grid.append(createElement("p", "empty-projects", "No encontré proyectos con esa tecnología todavía."));
+      grid.append(createElement("p", "empty-projects", "No hay proyectos disponibles para esta tecnología."));
       return;
     }
     visibleProjects.forEach((project, index) => grid.append(createProjectCard(project, index)));

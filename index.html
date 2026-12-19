@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Seba Giannini — Código, cables y curiosidad</title>
-  <meta name="description" content="Portfolio de Sebastián Giannini: desarrollo Java, ciberseguridad, electrónica e IoT." />
+  <title>Sebastián Giannini — Portfolio profesional</title>
+  <meta name="description" content="Portfolio profesional de Sebastián Giannini. Desarrollo de software, análisis de sistemas, electrónica, automatización y tecnologías de la información." />
   <meta name="theme-color" content="#181514" />
-  <meta property="og:title" content="Seba Giannini — Portfolio" />
-  <meta property="og:description" content="Desarrollo Java, ciberseguridad, electrónica e IoT." />
+  <meta property="og:title" content="Sebastián Giannini — Portfolio profesional" />
+  <meta property="og:description" content="Experiencia profesional, proyectos y conocimientos en software, hardware, análisis de sistemas y tecnologías de la información." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23181514'/%3E%3Ctext x='50' y='68' fill='%23f36e45' font-family='Arial' font-size='48' font-weight='700' text-anchor='middle'%3ESG%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
@@ -16,10 +16,10 @@
     "@context":"https://schema.org",
     "@type":"Person",
     "name":"Sebastián Giannini",
-    "jobTitle":"Desarrollador Java, analista QA y profesor de electrónica",
+    "description":"Mi perfil profesional combina el desarrollo de software, la electrónica y la automatización. Mi formación y experiencia me permiten desenvolverme con soltura tanto en hardware como en software.",
     "url":"https://sebagianninidev.github.io/portfolio-sgiannini/",
     "sameAs":["https://github.com/SebaGianniniDev","https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/"],
-    "knowsAbout":["Java","Spring Boot","MySQL","Docker","ESP32","Arduino","IoT"]
+    "knowsAbout":["Java","Spring Boot","JavaScript","React","MySQL","PostgreSQL","Docker","Git","Linux","Python","Arduino","ESP32","IoT"]
   }
   </script>
 </head>
@@ -34,8 +34,9 @@
       </a>
 
       <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#sobre-mi">Perfil</a>
         <a href="#proyectos">Proyectos</a>
-        <a href="#recorrido">Recorrido</a>
+        <a href="#recorrido">Trayectoria</a>
         <a href="#contacto">Contacto</a>
       </nav>
 
@@ -43,7 +44,6 @@
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar a tema claro" title="Cambiar tema">
           <span aria-hidden="true">◐</span>
         </button>
-        <a class="text-link" id="cvLink" href="./Giannini-Sebastian.pdf" download>CV ↗</a>
       </div>
     </div>
   </header>
@@ -51,27 +51,28 @@
   <main id="contenido">
     <section id="inicio" class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span>01</span> CÓDIGO, CABLES Y CURIOSIDAD</p>
-        <h1 id="hero-title">Hago que las cosas <em>funcionen.</em></h1>
-        <p class="hero-lead">
-          Soy Seba. Desarrollo con Java, me interesa la seguridad y todavía disfruto entender qué pasa detrás de cada sistema.
-        </p>
-        <p class="role-line">Ahora mismo: <span id="roleTyper" data-roles='["construyendo con Spring", "aprendiendo seguridad", "conectando hardware e ideas"]'>construyendo con Spring</span><span class="cursor" aria-hidden="true">_</span></p>
+        <p class="eyebrow"><span>01</span> PORTFOLIO PROFESIONAL</p>
+        <h1 id="hero-title">Hola, soy Sebastián Giannini.</h1>
+        <p class="hero-lead">Mi perfil profesional combina el desarrollo de software, la electrónica y la automatización. Mi formación y experiencia me permiten desenvolverme con soltura tanto en hardware como en software.</p>
+        <p class="hero-lead">Me caracteriza la capacidad de analizar distintas problemáticas, diagnosticar incidencias y plantear soluciones técnicas, adaptándome a diferentes tecnologías y entornos de trabajo.</p>
+        <p class="role-line">Mis áreas de interés: <span id="roleTyper" data-roles='["Desarrollo de software","Análisis de sistemas","Seguridad informática","Calidad de software","Automatización e IoT","Soporte e integración IT"]'>Desarrollo de software</span><span class="cursor" aria-hidden="true">_</span></p>
 
         <div class="hero-actions">
-          <a class="button button-primary" href="#proyectos">Ver lo que hice <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
           <a class="button button-quiet" href="https://github.com/SebaGianniniDev" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
 
         <ul class="hero-tags" aria-label="Áreas principales">
-          <li>Java &amp; Spring</li>
+          <li>Software</li>
+          <li>Hardware</li>
+          <li>Análisis de sistemas</li>
           <li>Seguridad</li>
-          <li>Electrónica</li>
+          <li>Automatización</li>
         </ul>
       </div>
 
       <div class="portrait-area">
-        <div class="portrait-note">humano detrás del código</div>
         <div class="portrait-frame">
           <img src="./assets/greetings.png" alt="Ilustración de Sebastián Giannini saludando" />
         </div>
@@ -81,22 +82,22 @@
 
     <section id="sobre-mi" class="section container" aria-labelledby="about-title">
       <div class="section-heading">
-        <p class="eyebrow"><span>02</span> UN POCO SOBRE MÍ</p>
-        <h2 id="about-title">No llegué a sistemas por casualidad.</h2>
+        <p class="eyebrow"><span>02</span> PERFIL PROFESIONAL</p>
+        <h2 id="about-title">Un poco sobre mi perfil profesional.</h2>
       </div>
       <div class="about-grid">
         <div class="about-copy">
-          <p>
-            Soy Técnico Superior en Automatización y Robótica y actualmente curso la Licenciatura en Informática. En mi último rol trabajé como desarrollador Java, colaboré en QA y también fui profesor de electrónica.
-          </p>
-          <p>
-            Me sigo formando en desarrollo de software, ciberseguridad y el ecosistema Spring. Me gusta pasar de una idea a algo que se pueda probar, romper, ajustar y volver a intentar.
-          </p>
+          <p>Mi formación en electrónica, automatización y robótica me permitió adquirir conocimientos que abarcan desde el diseño de circuitos y la programación de microcontroladores hasta el desarrollo de aplicaciones de software.</p>
+          <p>A lo largo de mi trayectoria profesional trabajé en el desarrollo y mantenimiento de sistemas ERP, relevamiento de requerimientos, soporte técnico, integración de dispositivos, pruebas de software y docencia técnica.</p>
+          <p>Disfruto especialmente del análisis y la resolución de problemas. Ante una incidencia, busco comprender el contexto, identificar su origen, evaluar las posibles alternativas y validar la solución implementada.</p>
+          <p>Me siento cómodo trabajando en distintos niveles de un sistema, tanto en el diagnóstico de dispositivos electrónicos como en el desarrollo de aplicaciones, el análisis de procesos y la integración de tecnologías.</p>
+          <p>Actualmente continúo mi formación universitaria en informática y amplío mis conocimientos en desarrollo de software, arquitectura de sistemas, seguridad informática y calidad de software.</p>
+          <p>Busco oportunidades profesionales que me permitan aplicar mis conocimientos, afrontar nuevos desafíos técnicos y continuar creciendo dentro del sector tecnológico.</p>
         </div>
         <aside class="side-note" aria-label="Intereses personales">
           <span class="note-pin" aria-hidden="true"></span>
           <p class="note-title">Fuera de la pantalla</p>
-          <p>Guitarra, deporte, videojuegos, paseos y tiempo de calidad con mi gente.</p>
+          <p>Disfruto de la música, tocar la guitarra, hacer deporte y experimentar con proyectos de electrónica. La curiosidad por aprender y entender cómo funcionan las cosas también forma parte de mi tiempo libre.</p>
         </aside>
       </div>
     </section>
@@ -105,17 +106,23 @@
       <div class="section-heading split-heading">
         <div>
           <p class="eyebrow"><span>03</span> HERRAMIENTAS DE TRABAJO</p>
-          <h2 id="stack-title">Mi stack, sin humo.</h2>
+          <h2 id="stack-title">Mi stack tecnológico.</h2>
         </div>
-        <p>Las tecnologías con las que vengo construyendo y aprendiendo.</p>
+        <p>A lo largo de mi formación y experiencia profesional incorporé distintas tecnologías y herramientas que utilizo para desarrollar aplicaciones, analizar sistemas, resolver incidencias e implementar soluciones.</p>
       </div>
       <div class="stack-logos">
-        <div class="stack-item"><img src="./assets/java.png" alt="Java" /><span>Java</span></div>
-        <div class="stack-item"><img src="./assets/spring.png" alt="Spring Boot" /><span>Spring Boot</span></div>
-        <div class="stack-item"><img src="./assets/mysql.png" alt="MySQL" /><span>MySQL</span></div>
-        <div class="stack-item"><img src="./assets/docker.png" alt="Docker" /><span>Docker</span></div>
-        <div class="stack-item"><img src="./assets/react.png" alt="React" /><span>React</span></div>
-        <div class="stack-item"><img src="./assets/angular.png" alt="Angular" /><span>Angular</span></div>
+        <div class="stack-item"><img src="./assets/java.png" alt="Java" loading="lazy" /><span>Java</span></div>
+        <div class="stack-item"><img src="./assets/spring.png" alt="Spring Boot" loading="lazy" /><span>Spring Boot</span></div>
+        <div class="stack-item"><img src="./assets/javascript.svg" alt="JavaScript" loading="lazy" /><span>JavaScript</span></div>
+        <div class="stack-item"><img src="./assets/react.png" alt="React" loading="lazy" /><span>React</span></div>
+        <div class="stack-item"><img src="./assets/mysql.png" alt="MySQL" loading="lazy" /><span>MySQL</span></div>
+        <div class="stack-item"><img src="./assets/postgresql.svg" alt="PostgreSQL" loading="lazy" /><span>PostgreSQL</span></div>
+        <div class="stack-item"><img src="./assets/docker.png" alt="Docker" loading="lazy" /><span>Docker</span></div>
+        <div class="stack-item"><img src="./assets/git.svg" alt="Git" loading="lazy" /><span>Git</span></div>
+        <div class="stack-item"><img src="./assets/linux.svg" alt="Linux" loading="lazy" /><span>Linux</span></div>
+        <div class="stack-item"><img src="./assets/python.svg" alt="Python" loading="lazy" /><span>Python</span></div>
+        <div class="stack-item"><img src="./assets/arduino.svg" alt="Arduino" loading="lazy" /><span>Arduino</span></div>
+        <div class="stack-item"><img src="./assets/esp32.svg" alt="ESP32" loading="lazy" /><span>ESP32</span></div>
       </div>
     </section>
 
@@ -123,9 +130,9 @@
       <div class="section-heading split-heading">
         <div>
           <p class="eyebrow"><span>04</span> PROYECTOS</p>
-          <h2 id="projects-title">Cosas que saqué del papel.</h2>
+          <h2 id="projects-title">Proyectos profesionales.</h2>
         </div>
-        <p>Una mezcla de backend, automatización y desafíos full stack.</p>
+        <p>Una selección de proyectos personales, académicos y desafíos técnicos en los que puse en práctica mis conocimientos de desarrollo de software, electrónica, automatización e integración de sistemas.</p>
       </div>
       <div class="filters" id="filters" aria-label="Filtrar proyectos por tecnología"></div>
       <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
@@ -133,40 +140,204 @@
 
     <section id="skills" class="section container" aria-labelledby="skills-title">
       <div class="section-heading">
-        <p class="eyebrow"><span>05</span> LO QUE TRAIGO A LA MESA</p>
-        <h2 id="skills-title">Áreas en las que me muevo.</h2>
+        <p class="eyebrow"><span>05</span> ÁREAS DE INTERÉS</p>
+        <h2 id="skills-title">Estas son mis áreas de interés.</h2>
+        <p class="section-intro">Me interesa comprender la tecnología desde distintas perspectivas, tanto en el desarrollo de nuevas soluciones como en el análisis, mantenimiento y mejora de sistemas existentes.</p>
       </div>
       <div class="skills-grid">
-        <article class="skill-card"><h3>Backend</h3><p>Java · Spring Boot · JPA/Hibernate · REST · Maven · Gradle · C · Python · Node.js</p></article>
-        <article class="skill-card"><h3>Seguridad</h3><p>Pentesting · Nmap · Kali Linux · shell scripting · redes y protocolos</p></article>
-        <article class="skill-card"><h3>Datos</h3><p>MySQL · PostgreSQL · SQL · JPA Criteria · MongoDB</p></article>
-        <article class="skill-card"><h3>Frontend</h3><p>HTML · CSS · JavaScript · TypeScript básico · JSP · React básico</p></article>
-        <article class="skill-card"><h3>Infra</h3><p>Docker · GitHub Actions · CI/CD básico</p></article>
-        <article class="skill-card"><h3>IoT y docencia</h3><p>ESP32/ESP8266 · Arduino · UART/I2C/SPI · sensores · guías prácticas · PCB</p></article>
+        <article class="skill-card">
+          <h3>Desarrollo de software</h3>
+          <p>Aplicaciones web, APIs REST, arquitectura backend y sistemas distribuidos.</p>
+          <p class="skill-technologies">Tecnologías: Java · Spring Boot · JavaScript · React</p>
+        </article>
+        <article class="skill-card">
+          <h3>Análisis de sistemas</h3>
+          <p>Relevamiento de requerimientos, análisis de procesos e integración de sistemas.</p>
+          <p class="skill-technologies">Tecnologías y herramientas: ERP · SQL · Documentación técnica</p>
+        </article>
+        <article class="skill-card">
+          <h3>Ciberseguridad</h3>
+          <p>Seguridad de aplicaciones, redes, autenticación y análisis de vulnerabilidades.</p>
+          <p class="skill-technologies">Tecnologías: Kali Linux · Nmap · OAuth2 · JWT</p>
+        </article>
+        <article class="skill-card">
+          <h3>Calidad de software</h3>
+          <p>Pruebas funcionales y unitarias, detección de incidencias y validación de soluciones.</p>
+          <p class="skill-technologies">Tecnologías: JUnit · Mockito · Swagger/OpenAPI</p>
+        </article>
+        <article class="skill-card">
+          <h3>Soporte e infraestructura IT</h3>
+          <p>Diagnóstico de problemas, mantenimiento de sistemas y resolución de incidencias.</p>
+          <p class="skill-technologies">Tecnologías: Linux · Docker · Git · Redes</p>
+        </article>
+        <article class="skill-card">
+          <h3>Electrónica y automatización</h3>
+          <p>Diseño electrónico, sistemas embebidos e integración de hardware y software.</p>
+          <p class="skill-technologies">Tecnologías: ESP32 · Arduino · C/C++ · IoT</p>
+        </article>
+      </div>
+      <div class="competencies" aria-labelledby="competencies-title">
+        <h3 id="competencies-title">Competencias profesionales</h3>
+        <p class="section-intro">Además de mis conocimientos técnicos, mi experiencia me permitió desarrollar capacidades que aplico al análisis, diagnóstico y resolución de problemas en distintos entornos tecnológicos.</p>
+        <dl class="competencies-list">
+          <div><dt>Capacidad analítica</dt><dd>Comprensión de problemáticas, procesos y requerimientos.</dd></div>
+          <div><dt>Resolución de incidencias</dt><dd>Diagnóstico, identificación de causas y validación de soluciones.</dd></div>
+          <div><dt>Integración tecnológica</dt><dd>Interacción entre hardware, software, dispositivos y servicios.</dd></div>
+          <div><dt>Pensamiento sistémico</dt><dd>Comprensión de sistemas y sus interdependencias.</dd></div>
+          <div><dt>Adaptabilidad tecnológica</dt><dd>Incorporación de herramientas y conocimientos en distintos entornos.</dd></div>
+          <div><dt>Comunicación técnica</dt><dd>Documentación y transmisión clara de conocimientos.</dd></div>
+        </dl>
       </div>
     </section>
 
     <section id="recorrido" class="section container" aria-labelledby="journey-title">
       <div class="section-heading">
-        <p class="eyebrow"><span>06</span> RECORRIDO</p>
-        <h2 id="journey-title">Aprender, hacer, repetir.</h2>
+        <p class="eyebrow"><span>06</span> TRAYECTORIA</p>
+        <h2 id="journey-title">Mi trayectoria profesional y académica.</h2>
+        <p class="section-intro">Mi recorrido reúne experiencias en desarrollo de software, electrónica, soporte técnico y educación. Cada una de ellas contribuyó a ampliar mi perspectiva y fortalecer mi capacidad para resolver problemas técnicos.</p>
       </div>
-      <ol class="timeline">
-        <li class="timeline-item"><span class="timeline-date">En curso</span><div><h3>Licenciatura en Informática</h3><p>Formación universitaria actual.</p></div></li>
-        <li class="timeline-item"><span class="timeline-date">2015—2017</span><div><h3>Tecnicatura Superior en Automatización y Robótica</h3><p>La base que conectó hardware, control y programación.</p></div></li>
-        <li class="timeline-item"><span class="timeline-date">2024—2025</span><div><h3><a href="https://todocodeacademy.com/certificate/spring-boot-poe/" target="_blank" rel="noreferrer">Desarrollo de APIs en Java con Spring Boot ↗</a></h3><p>Profundización en el stack con el que hoy más construyo.</p></div></li>
-        <li class="timeline-item"><span class="timeline-date">Sep. 2025</span><div><h3><a href="https://todocodeacademy.com/certificate/m7p/" target="_blank" rel="noreferrer">Microservicios con Spring Cloud ↗</a></h3><p>Arquitecturas distribuidas, comunicación entre servicios y práctica.</p></div></li>
-      </ol>
+      <div class="journey-panels">
+        <div class="journey-panel" id="experience">
+          <h3>Experiencia profesional</h3>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <span class="timeline-date">Abril 2018 — Actualidad</span>
+              <div>
+                <h4>E.E.S.T. N.º 3 — San Isidro</h4>
+                <p class="journey-position">Profesor de educación técnica</p>
+                <p>Me desempeño como docente en áreas relacionadas con la electrónica, la programación, los sistemas digitales y el desarrollo web. Planifico actividades, elaboro documentación técnica y acompaño a los estudiantes en el desarrollo de proyectos integradores que combinan hardware y software.</p>
+                <ul class="journey-tags">
+                  <li class="project-tag">Electrónica</li>
+                  <li class="project-tag">Programación</li>
+                  <li class="project-tag">Arduino</li>
+                  <li class="project-tag">ESP32</li>
+                  <li class="project-tag">Documentación técnica</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">Septiembre 2024 — Septiembre 2025</span>
+              <div>
+                <h4>Grúas San Blas S.A.</h4>
+                <p class="journey-position">Desarrollador Java Full Stack</p>
+                <p>Participé en el desarrollo y mantenimiento del sistema ERP de la compañía, trabajando con Java, CUBA Platform y Jmix. Mis responsabilidades incluyeron el relevamiento de requerimientos, la resolución de incidencias, la refactorización de código y la optimización de procesos empresariales.</p>
+                <p>También trabajé en la automatización de reportes, consultas SQL, pruebas de aplicaciones y despliegues, colaborando con usuarios y equipos técnicos.</p>
+                <ul class="journey-tags">
+                  <li class="project-tag">Java</li>
+                  <li class="project-tag">CUBA Platform</li>
+                  <li class="project-tag">Jmix</li>
+                  <li class="project-tag">MySQL</li>
+                  <li class="project-tag">BPM</li>
+                  <li class="project-tag">GitLab</li>
+                  <li class="project-tag">Tomcat</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">Diciembre 2016 — Noviembre 2017</span>
+              <div>
+                <h4>Exemys S.R.L.</h4>
+                <p class="journey-position">Soporte Técnico / QA Jr.</p>
+                <p>Brindé soporte técnico presencial y remoto, realizando tareas de diagnóstico, resolución de incidencias y validación de hardware y software. Trabajé con dispositivos de comunicación industrial, protocolos Modbus y programación de scripts personalizados para atender necesidades específicas de los clientes.</p>
+                <ul class="journey-tags">
+                  <li class="project-tag">Soporte IT</li>
+                  <li class="project-tag">Testing</li>
+                  <li class="project-tag">Modbus</li>
+                  <li class="project-tag">Scripting</li>
+                  <li class="project-tag">Comunicaciones industriales</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">Marzo 2015 — Septiembre 2016</span>
+              <div>
+                <h4>Smart Locks S.A.</h4>
+                <p class="journey-position">Técnico de Desarrollo de Producto</p>
+                <p>Participé en el desarrollo y mantenimiento de dispositivos electrónicos, la programación de microcontroladores y la mejora de firmware. Realicé tareas de diagnóstico, pruebas y validación de prototipos y productos antes de su lanzamiento.</p>
+                <ul class="journey-tags">
+                  <li class="project-tag">C/C++</li>
+                  <li class="project-tag">Firmware</li>
+                  <li class="project-tag">Microcontroladores</li>
+                  <li class="project-tag">Electrónica</li>
+                  <li class="project-tag">Testing</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <div class="journey-panel" id="education">
+          <h3>Formación académica</h3>
+          <ol class="timeline timeline-compact">
+            <li class="timeline-item">
+              <span class="timeline-date">En curso</span>
+              <div>
+                <h4>Tecnicatura Superior en Informática Aplicada</h4>
+                <p>UTN — INSPT</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">En curso</span>
+              <div>
+                <h4>Licenciatura en Informática</h4>
+                <p>Universidad Nacional de Hurlingham — UNAHUR</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2018 — 2019</span>
+              <div>
+                <h4>Tramo de Formación Pedagógica Nivel II</h4>
+                <p>CAPACYT</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2015 — 2017</span>
+              <div>
+                <h4>Técnico Superior en Automatización y Robótica</h4>
+                <p>ISFT N.º 185</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">Finalizado</span>
+              <div>
+                <h4>Técnico en Electrónica</h4>
+                <p>Instituto Leonardo Murialdo — PIO XII</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <div class="journey-panel" id="courses">
+          <h3>Cursos e idiomas</h3>
+          <h4>Formación complementaria</h4>
+          <ul class="journey-courses">
+            <li>
+              <h5 id="course-1">Desarrollo de APIs en Java con Spring Boot</h5>
+              <p>Desarrollo de servicios REST, persistencia de datos y construcción de aplicaciones backend utilizando el ecosistema Spring.</p>
+              <a id="certificate-1" aria-labelledby="certificate-1 course-1" href="https://todocodeacademy.com/certificate/spring-boot-poe/" target="_blank" rel="noopener noreferrer">Ver certificado ↗</a>
+            </li>
+            <li>
+              <h5 id="course-2">Microservicios con Spring Cloud</h5>
+              <p>Diseño de arquitecturas distribuidas, comunicación entre servicios e integración de aplicaciones basadas en microservicios.</p>
+              <a id="certificate-2" aria-labelledby="certificate-2 course-2" href="https://todocodeacademy.com/certificate/m7p/" target="_blank" rel="noopener noreferrer">Ver certificado ↗</a>
+            </li>
+          </ul>
+          <h4>Idiomas</h4>
+          <dl class="journey-languages">
+            <div><dt>Español</dt><dd>Nativo</dd></div>
+            <div><dt>Inglés</dt><dd>Intermedio — B2</dd></div>
+          </dl>
+        </div>
+      </div>
     </section>
 
     <section id="contacto" class="section container contact-section" aria-labelledby="contact-title">
       <div>
         <p class="eyebrow"><span>07</span> CONTACTO</p>
-        <h2 id="contact-title">¿Hablamos?</h2>
-        <p>Si te interesa trabajar conmigo o querés charlar sobre un proyecto, escribime.</p>
+        <h2 id="contact-title">Sigamos en contacto.</h2>
+        <p>Estoy abierto a nuevas oportunidades profesionales que me permitan aplicar mis conocimientos, participar en proyectos tecnológicos y continuar desarrollando mis capacidades.</p>
+        <p>Si te interesa conocer más sobre mi perfil o considerás que mi experiencia puede aportar valor a tu equipo, podemos conversar.</p>
       </div>
       <div class="contact-links">
-        <a href="mailto:sebastiangiannini95@gmail.com"><span>Mail</span><strong>sebastiangiannini95@gmail.com</strong><b aria-hidden="true">↗</b></a>
+        <a href="mailto:sebastiangiannini95@gmail.com"><span>Correo electrónico</span><strong>sebastiangiannini95@gmail.com</strong><b aria-hidden="true">↗</b></a>
         <a href="https://www.linkedin.com/in/sebasti%C3%A1n-giannini-a11b8a9b/" target="_blank" rel="noreferrer"><span>LinkedIn</span><strong>Sebastián Giannini</strong><b aria-hidden="true">↗</b></a>
         <a href="https://github.com/SebaGianniniDev" target="_blank" rel="noreferrer"><span>GitHub</span><strong>@SebaGianniniDev</strong><b aria-hidden="true">↗</b></a>
       </div>
@@ -174,7 +345,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container"><span>Hecho a mano con HTML, CSS y JavaScript.</span><span>© <span id="year"></span> Seba Giannini.</span></div>
+    <div class="container"><span>Diseñado y desarrollado por Sebastián Giannini.</span><span>© <span id="year"></span> Seba Giannini.</span></div>
   </footer>
   <script type="module" src="./js/app.js"></script>
 </body>
