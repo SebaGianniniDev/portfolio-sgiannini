@@ -1,4 +1,5 @@
 import { projects } from "./data/portfolio.js";
+import { initJourneyTabs } from "./features/journey-tabs.js";
 import { initProjects } from "./features/projects.js";
 import { initRoleTyper } from "./features/role-typer.js";
 import { initTheme } from "./features/theme.js";
@@ -12,3 +13,4 @@ initTheme();
 initYear();
 initProjects(projects);
 initRoleTyper();
+initJourneyTabs();
